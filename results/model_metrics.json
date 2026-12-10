@@ -1,0 +1,75 @@
+{
+  "train": "2024-07-01 to 2024-10-14",
+  "test": "2024-10-15 to 2024-10-31 (17 days, hourly)",
+  "weather_note": "observed weather used as a stand-in for a day-ahead weather forecast",
+  "system_hourly": {
+    "model": {
+      "r2": 0.9606,
+      "mae": 17.21,
+      "wape_pct": 10.99
+    },
+    "ablation_without_weather": {
+      "r2": 0.9524,
+      "mae": 18.7,
+      "wape_pct": 11.94
+    },
+    "baseline_same_hour_last_week": {
+      "r2": 0.9412,
+      "mae": 20.44,
+      "wape_pct": 13.05
+    },
+    "baseline_2_week_same_hour_mean": {
+      "r2": 0.9545,
+      "mae": 17.74,
+      "wape_pct": 11.32
+    },
+    "chosen_params": {
+      "learning_rate": 0.03,
+      "num_leaves": 15,
+      "rounds": 300,
+      "validation_wape_pct": 13.0,
+      "validation_wape_blend_pct": 12.25,
+      "model_weight": 0.5
+    },
+    "lightgbm_only": {
+      "r2": 0.9561,
+      "mae": 18.45,
+      "wape_pct": 11.77
+    }
+  },
+  "top20_station_hourly": {
+    "model": {
+      "r2": 0.766,
+      "mae": 1.56,
+      "wape_pct": 44.78
+    },
+    "ablation_without_weather": {
+      "r2": 0.7759,
+      "mae": 1.55,
+      "wape_pct": 44.61
+    },
+    "baseline_same_hour_last_week": {
+      "r2": 0.6229,
+      "mae": 1.94,
+      "wape_pct": 55.8
+    },
+    "baseline_2_week_same_hour_mean": {
+      "r2": 0.7204,
+      "mae": 1.71,
+      "wape_pct": 49.23
+    },
+    "chosen_params": {
+      "learning_rate": 0.03,
+      "num_leaves": 63,
+      "rounds": 600,
+      "validation_wape_pct": 42.7,
+      "validation_wape_blend_pct": 43.88,
+      "model_weight": 1.0
+    },
+    "lightgbm_only": {
+      "r2": 0.766,
+      "mae": 1.56,
+      "wape_pct": 44.78
+    }
+  }
+}

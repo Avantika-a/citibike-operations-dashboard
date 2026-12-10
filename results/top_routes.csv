@@ -1,0 +1,11 @@
+start_station_name,end_station_name,trips,median_minutes
+Hoboken Terminal - Hudson St & Hudson Pl,Hoboken Ave at Monmouth St,655,6.1
+Grove St PATH,Marin Light Rail,491,3.5
+Liberty Light Rail,Grove St PATH,490,6.6
+Grove St PATH,Liberty Light Rail,460,6.8
+Hoboken Terminal - River St & Hudson Pl,11 St & Washington St,433,7.0
+Hoboken Terminal - River St & Hudson Pl,8 St & Washington St,433,5.0
+McGinley Square,Bergen Ave & Sip Ave,423,2.9
+Hamilton Park,Grove St PATH,401,4.8
+Marin Light Rail,Grove St PATH,387,3.1
+Hoboken Ave at Monmouth St,Hoboken Terminal - Hudson St & Hudson Pl,379,6.3

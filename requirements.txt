@@ -1,0 +1,8 @@
+duckdb>=1.1
+pandas>=2.0
+matplotlib>=3.8
+plotly>=5.24
+streamlit>=1.40
+pyarrow
+lightgbm>=4.0
+scikit-learn>=1.3
