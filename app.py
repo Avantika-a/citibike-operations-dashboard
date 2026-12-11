@@ -45,7 +45,7 @@ def style(fig, height=320):
 
 
 # ---- Filters (one row, above everything) ----
-st.title("Citi Bike Operations — Jersey City & Hoboken")
+st.title("Citi Bike Operations: Jersey City & Hoboken")
 f1, f2, f3 = st.columns([2, 1, 1])
 dates = f1.date_input("Date range", (lo, hi), min_value=lo, max_value=hi)
 riders = f2.multiselect("Rider type", ["member", "casual"], ["member", "casual"])
@@ -119,7 +119,7 @@ fig.update_layout(map=dict(style="carto-positron", center=dict(lat=s.lat.mean(),
                   height=520, margin=dict(l=0, r=0, t=0, b=0), font=FONT)
 m1, m2 = st.columns([3, 2])
 m1.plotly_chart(fig, width='stretch')
-m2.markdown("**Biggest imbalances** — blue stations gain bikes, red stations lose them (trucks must refill).")
+m2.markdown("**Biggest imbalances**: blue stations gain bikes, red stations lose them (trucks must refill).")
 m2.dataframe(s.reindex(s["net_flow"].abs().sort_values(ascending=False).index).head(12)
              [["station_name", "departures", "arrivals", "net_flow"]],
              hide_index=True, width='stretch')
@@ -160,7 +160,7 @@ else:
     fig = go.Figure()
     fig.add_scatter(x=d.ts, y=d.trips, name="Actual", line_color=BLUE)
     fig.add_scatter(x=d.ts, y=d.forecast, name="Forecast", line_color=ORANGE)
-    fig.update_layout(title=f"Trips started per hour — {pick}")
+    fig.update_layout(title=f"Trips started per hour: {pick}")
     st.plotly_chart(style(fig, 360), width="stretch")
     st.caption("Trained on 1 Jul – 14 Oct 2024; settings chosen on 30 Sep – 14 Oct. Observed weather stands in "
                "for a day-ahead weather forecast. Single stations average a few trips an hour, so percentage "

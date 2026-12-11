@@ -17,7 +17,7 @@ The dashboard queries a Parquet file with DuckDB on every interaction, so filter
 
 ## Key findings (October 2024)
 
-- **117,901 clean trips, ~3,800 a day.** Members take **75.9%** of trips; **58.9%** are on e-bikes. The median trip is just **6.2 minutes** and 1.1 km — mostly short hops to transit.
+- **117,901 clean trips, ~3,800 a day.** Members take **75.9%** of trips; **58.9%** are on e-bikes. The median trip is just **6.2 minutes** and 1.1 km, mostly short hops to transit.
 - **Two different customers:** members ride commuter-shaped peaks (8am and 5–6pm on weekdays) and take only 21% of their trips at weekends. Casual riders take 35% of trips at weekends, ride longer (7.8 vs 5.8 min median) and prefer e-bikes (71%).
 - **Transit hubs drive rebalancing.** On an average weekday morning **Grove St PATH and Hoboken Terminal each gain ~80 more bikes than they lose** between 7 and 10am, as riders bike to the train. Residential stations such as Hamilton Park, Brunswick St and Liberty Light Rail drain by ~13 bikes each. Trucks need to move bikes from the hubs back to the neighbourhoods before the evening return wave.
 - **The busiest route** is Hoboken Terminal (Hudson St) → Hoboken Ave at Monmouth St (655 trips); five of the top ten routes start or end at Grove St PATH.
